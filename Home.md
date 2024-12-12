@@ -1,6 +1,6 @@
 # Onlineshop
 
-**Team:** Magdalena Asanin, Rosani
+**Team:** Magdalena, Rosani, Yannick
 
 ## Überblick des Projekts
 In diesem Projekt wird eine moderne Plattform entwickelt, die auf einer **Microservices-Architektur** basiert. Die Plattform stellt grundlegende Funktionen für das Online-Shopping bereit und verwendet dabei bewährte **Microservices-Patterns** sowie Best Practices, um eine skalierbare und wartbare Architektur zu gewährleisten.
