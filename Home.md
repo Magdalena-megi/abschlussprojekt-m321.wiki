@@ -34,7 +34,7 @@ Die Architektur der Plattform folgt einem **Microservices-Ansatz**, bei dem jede
 
 
 
-**Abbildung 1:** Systemarchitektur der E-Commerce Plattform (dies kann durch ein Diagramm ergänzt werden)
+**Abbildung 1:** Systemarchitektur der Online-Shop Plattform (dies kann durch ein Diagramm ergänzt werden)
 
 ### Microservices und ihre Funktionen
 
