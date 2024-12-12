@@ -1,9 +1,9 @@
-# E-Commerce Microservices Plattform
+# Onlineshop
 
 **Team:** Magdalena Asanin, Rosani
 
 ## Überblick des Projekts
-In diesem Projekt wird eine moderne E-Commerce-Plattform entwickelt, die auf einer **Microservices-Architektur** basiert. Die Plattform stellt grundlegende Funktionen für das Online-Shopping bereit und verwendet dabei bewährte **Microservices-Patterns** sowie Best Practices, um eine skalierbare und wartbare Architektur zu gewährleisten.
+In diesem Projekt wird eine moderne Plattform entwickelt, die auf einer **Microservices-Architektur** basiert. Die Plattform stellt grundlegende Funktionen für das Online-Shopping bereit und verwendet dabei bewährte **Microservices-Patterns** sowie Best Practices, um eine skalierbare und wartbare Architektur zu gewährleisten.
 
 ## Technologie Stack
 
@@ -29,7 +29,10 @@ In diesem Projekt wird eine moderne E-Commerce-Plattform entwickelt, die auf ein
 
 Die Architektur der Plattform folgt einem **Microservices-Ansatz**, bei dem jeder Service eine spezifische Funktion übernimmt und über APIs miteinander kommuniziert. Hier ist eine grundlegende Übersicht:
 
-![Beschreibung des Bildes](https://ibb.co/9prmgQ2)
+
+<img width="365" alt="Bildschirmfoto 2024-12-12 um 07 56 15" src="https://github.com/user-attachments/assets/41d23a6a-f9e1-4c23-8daa-b6207861a117" />
+
+
 
 **Abbildung 1:** Systemarchitektur der E-Commerce Plattform (dies kann durch ein Diagramm ergänzt werden)
 
